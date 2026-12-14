@@ -1,0 +1,32 @@
+#include <iostream> 
+#include <vector> 
+#include <string> 
+#include <utility> 
+#include <queue>
+
+using namespace std;
+
+vector<string> g; 
+int n, m; 
+vector<char> c {'A', 'B', 'C', 'D'};  
+
+using point = pair<int, int>;  
+
+void bfs() { 
+	queue<point> q; 	
+	point start {0, 0}; 
+	q.push(start);
+	while (!q.empty()) { 
+		point curr = q.front(); 
+		q.pop(); 
+		
+	}
+}
+
+int main(void) { 
+	cin >> n >> m; 
+	g = vector<string>(n); 
+	for (auto &r : g) cin >> r;
+	bfs();
+	for (auto &r : g) { cout << r << '\n'; }
+}

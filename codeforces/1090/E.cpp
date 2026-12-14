@@ -104,8 +104,10 @@ void debug(i64 &&v) {
   std::cout << v << " "; 
 }
 
+
 void solve() { 
-  i64 n, m, k; 
+	
+	i64 n, m, k; 
   std::cin >> n >> m >> k; 
   std::string inst; 
 
@@ -122,5 +124,6 @@ void solve() {
     diff[i].second = *std::upper_bound(spikes.begin(), spikes.end(), pos[i]) - pos[i]; 
   }
 
-    
+  std::cout << diff[0].first << ' ' << diff[0].second << '\n';
+
 }

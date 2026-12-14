@@ -58,7 +58,7 @@ public:
   // If there is an extra carry then we append it at the end
   if (carry) {
     ListNode* sum_node = new ListNode(carry, nullptr);
-    ptr_res->next = sum_node;
+	 ptr_res->next = sum_node;
   }
 
   // Chopping off the extra 0 at the beginning of the list
